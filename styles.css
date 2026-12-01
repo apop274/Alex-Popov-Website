@@ -472,6 +472,34 @@ a {
   transition: transform 400ms ease;
 }
 
+.project__media-collage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  aspect-ratio: 4 / 3;
+  background: var(--border);
+}
+
+.project__media-collage img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.project__media-collage-main {
+  grid-row: 1 / -1;
+}
+
+.project__media--contain img {
+  display: block;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #ffffff;
+}
+
 .project__media:hover img {
   transform: scale(1.02);
 }
@@ -1497,6 +1525,14 @@ a {
 
   .project__media img {
     aspect-ratio: 16 / 10;
+  }
+
+  .project__media-collage {
+    aspect-ratio: 16 / 10;
+  }
+
+  .project__media-collage img {
+    aspect-ratio: auto;
   }
 
   .grid-two {
