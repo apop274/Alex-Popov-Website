@@ -169,6 +169,97 @@
 
           <div class="project-list">
             <article class="project reveal">
+              <a
+                class="project__media project__media--link project__media-collage"
+                href="https://github.com/apop274/Computer-Vision-Turret"
+                aria-label="Open the Person-Tracking Camera Turret GitHub repository"
+                rel="noreferrer"
+              >
+                <img
+                  class="project__media-collage-main"
+                  src="./assets/turret/tracking-view.jpg"
+                  alt="Live YOLO person-tracking view with bounding box, center line, pan angle, and frame rate"
+                  width="960"
+                  height="749"
+                  loading="lazy"
+                />
+                <img
+                  src="./assets/turret/turret-front.jpg"
+                  alt="Front view of the completed person-tracking camera turret"
+                  width="1000"
+                  height="1333"
+                  loading="lazy"
+                />
+                <img
+                  src="./assets/turret/turret-side.jpg"
+                  alt="Side view of the camera turret and custom enclosure"
+                  width="1000"
+                  height="1333"
+                  loading="lazy"
+                />
+              </a>
+              <div class="project__content">
+                <h3 class="project__title">
+                  <a href="https://github.com/apop274/Computer-Vision-Turret" rel="noreferrer"
+                    >Person-Tracking Computer Vision Turret</a
+                  >
+                </h3>
+                <p class="project__meta">Computer vision · Embedded control · Mechatronics</p>
+                <p class="project__desc">
+                  Built a desktop pan turret that detects a person with YOLO11n and rotates a USB
+                  camera to keep the target centered. A Python control loop converts pixel offset
+                  into a lens-aware angular error, then streams velocity commands to an ESP32 that
+                  drives a brushless gimbal motor.
+                </p>
+                <ul class="project__bullets">
+                  <li><strong>Vision</strong> — YOLO11n person detection at approximately 30 fps with a 95° camera field of view</li>
+                  <li><strong>Control</strong> — smoothed proportional tracking, 2° deadband, rate limiting, and 20–30 Hz commands</li>
+                  <li><strong>Firmware</strong> — ESP32 and SimpleFOC with acceleration-limited motion and moving/holding voltage control</li>
+                  <li><strong>Safety</strong> — 300 ms watchdog, frozen-feed stop, pan limits, and automatic camera reconnection</li>
+                  <li><strong>Mechanical</strong> — custom SolidWorks enclosure and camera mounts, manufactured by 3D printing</li>
+                </ul>
+                <p class="project__tags">
+                  Python · YOLO11n · OpenCV · ESP32 · SimpleFOC · Brushless motor control · SolidWorks · 3D printing
+                </p>
+                <div class="project__links">
+                  <a class="project__link" href="https://github.com/apop274/Computer-Vision-Turret" rel="noreferrer"
+                    >GitHub repository</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project__media project__media--contain">
+                <img
+                  src="./assets/zeolite/cascade-gate-reactor.png"
+                  alt="Cascade-gate concept for feeding saturated sorbent pellets through a vertical microwave desorption reactor"
+                  width="1200"
+                  height="670"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project__content">
+                <h3 class="project__title">Zeolite Microwave Desorption Reactor</h3>
+                <p class="project__meta">Nanfang Yu Lab · Columbia University · Research in progress</p>
+                <p class="project__desc">
+                  Contributing to the mechanical architecture of a vertical microwave reactor for
+                  zeolite-sorbent desorption. The cascade-gate concept controls how saturated pellets
+                  move through staged exposure zones while using gravity for material transfer.
+                </p>
+                <ul class="project__bullets">
+                  <li><strong>Research setting</strong> — Nanfang Yu Lab at Columbia University</li>
+                  <li><strong>Reactor architecture</strong> — vertical pathway for feeding saturated zeolite pellets through the microwave treatment region</li>
+                  <li><strong>Mechanism</strong> — linked sliding gates arranged as a sequential cascade</li>
+                  <li><strong>Material handling</strong> — bottom-to-top opening sequence manages pellet exposure and gravity-driven transfer</li>
+                </ul>
+                <p class="project__tags">
+                  SolidWorks · Mechanism design · Microwave desorption · Sorbent regeneration · Reactor systems
+                </p>
+              </div>
+            </article>
+
+            <article class="project reveal">
               <a class="project__media project__media--link" href="./projects/doppler-shift-device.html" aria-label="Open case study: Doppler shift device">
                 <img
                   src="./assets/doppler-device.png"
